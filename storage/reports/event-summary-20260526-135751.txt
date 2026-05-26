@@ -1,0 +1,12 @@
+EVENT REGISTRATION REPORT
+Generated At: 2026-05-26 13:57:51
+Personalized Rule: Group active registrations by event and ticket type.
+
+Total Records: 1
+Active Records: 1
+Inactive Records: 0
+
+Event: Tech Summit
+Registrations: 1
+  VIP: 1
+
